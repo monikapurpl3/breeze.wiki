@@ -15,13 +15,17 @@ no scrolling, tinted to the active mode.
 - **Eco / Turbo** — large, colourful switches.
 - **Power** — a big switch in the header: **faintly red when off, faintly green
   when on**, so the unit's state is never in doubt.
+- **The hourglass**, just left of the power switch — a
+  [sleep timer](#the-sleep-timer).
 
 ## How it stays in sync
 
 Every change is **optimistic with haptic feedback**: it reflects instantly, then
 reconciles with the server. The screen **never flickers** while refreshing — state
 merges in place, and a small indicator appears only while *you* have triggered a
-command.
+command. That indicator sits next to the status dot, in a slot reserved whether or
+not it is visible: it used to sit where the hourglass now is, and appearing and
+vanishing mid-command shifted the unit's name sideways.
 
 On Breeze Core ≥ 3.0.0 the app receives **live updates over SSE**, so the server
 pushes changes — including ones made by a schedule or another client — and the
@@ -46,6 +50,41 @@ things get added:
 
 The temperature slider ticks only when the value **crosses a notch**, not on every
 pixel of the drag.
+
+## The sleep timer
+
+The hourglass beside the power switch: tap it, pick how long the unit should stay
+on, and **the server** switches it off. It keeps its promise with the phone
+asleep, flat, or in another country — the app only places the order.
+
+Presets are 15, 30, 45, 60, 90 and 120 minutes, plus a custom box (1 minute to
+24 hours). While one is pending the hourglass fills in and shows the time left
+("42m"), and tapping it again offers to change or cancel.
+
+Two details that are deliberate rather than incidental:
+
+- **It asks the server for *minutes*, never for a time of day**, and counts down
+  from the `seconds_remaining` the server reports. Your phone's clock is used only
+  to measure elapsed time, never to decide what time it is. A phone in a different
+  timezone from its server, or with a clock that is simply wrong, still gets the
+  right result — and this app has been bitten by trusting the phone's clock
+  before (see [Security](Security#how-a-401-is-handled-and-why-it-matters)).
+- **Setting a timer replaces that unit's existing one.** Asking for "off in 30"
+  when one is already running means you changed your mind, not that you want two
+  competing promises about the same unit.
+
+The hourglass only appears when the server supports it (Breeze Core's
+`sleep_timer` feature), rather than appearing everywhere and failing. Server-side
+behaviour — what happens if the unit is unreachable, or the server was rebooting
+when the timer came due — is in
+[Timers](https://github.com/monikapurpl3/breeze-core/wiki/Timers).
+
+## While it loads
+
+Whenever the app is waiting on the server — at launch, or connecting to a unit —
+it shows a cat fact. They are **bundled**, not fetched: an app whose whole point
+is that nothing leaves your network would look absurd calling a cat-fact API, and
+it would fail on a LAN with no route out anyway.
 
 ## The temperature bar
 

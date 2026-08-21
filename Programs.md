@@ -30,3 +30,11 @@ screen is unavailable rather than broken.
 Curve editing and schedule-entry editing live here in the app; the server's web
 panel can view, apply, enable/disable and delete them, but sends you here to edit
 the points.
+
+## Not a program: the sleep timer
+
+"Off in 45 minutes" is a one-shot, and it lives on
+[the control screen](The-control-screen#the-sleep-timer) as an hourglass rather
+than in here. A program is a standing intention that keeps applying; a timer
+exists to happen once and then stop existing, so the server keeps them apart —
+[Timers](https://github.com/monikapurpl3/breeze-core/wiki/Timers).

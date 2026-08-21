@@ -54,3 +54,17 @@ together. See the compatibility table in [Installing it](Installing-Breeze).
 Vulnerabilities go to
 [SECURITY.md](https://github.com/monikapurpl3/breeze/blob/main/SECURITY.md)
 privately, not into a public issue.
+
+## Licences
+
+The in-app list (**Settings → Licences**) comes from Flutter's `LicenseRegistry`,
+which collects the LICENSE file of every Dart package in the graph at build time
+— so it cannot drift from what is actually linked, and needs no maintenance.
+
+It does not know about Gradle. Anything added to `android/app/build.gradle.kts`
+is invisible to it, which is how the AndroidX Car App Library behind
+[Android Auto](Android-Auto) — Apache-2.0, whose §4(a) asks that recipients get a
+copy of the licence — ended up with no attribution anywhere in the app. It is
+registered explicitly now in `lib/src/native_licenses.dart`, from a bundled copy
+of the licence text, and a test asserts the entry appears. **Add native
+dependencies to that file too.**

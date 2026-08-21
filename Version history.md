@@ -24,6 +24,21 @@ server offers — so nothing here requires upgrading both at once.
 
 ---
 
+## Unreleased, on `main`
+
+- **A sleep timer.** An hourglass beside the power switch: pick how long the unit
+  stays on and the *server* turns it off, so it works with the phone away. Asks
+  for minutes rather than a time of day and counts down from the server's own
+  figure, so a phone in another timezone — or with a wrong clock — still gets the
+  right result. See [the control screen](The-control-screen#the-sleep-timer).
+- **The refresh indicator moved** next to the status dot, into a fixed-width slot.
+  It used to sit where the hourglass now goes, and appearing mid-command shifted
+  the unit's name sideways.
+- **Cat facts while waiting** on the server, bundled rather than fetched.
+- **The native dependencies' licences are registered.** Flutter's licence page
+  only walks Dart packages, so the AndroidX Car App Library behind Android Auto
+  had no attribution in the app at all.
+
 ## 2.2.6 — 16 August 2026
 
 **The outdoor sensor, finally used.** The units report an outdoor temperature —
