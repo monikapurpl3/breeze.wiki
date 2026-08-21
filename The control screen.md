@@ -73,8 +73,9 @@ Two details that are deliberate rather than incidental:
   when one is already running means you changed your mind, not that you want two
   competing promises about the same unit.
 
-The hourglass only appears when the server supports it (Breeze Core's
-`sleep_timer` feature), rather than appearing everywhere and failing. Server-side
+The hourglass only appears when the server supports it (Breeze Core 3.2.0 or
+newer, advertising the `sleep_timer` feature), rather than appearing everywhere
+and failing. Server-side
 behaviour — what happens if the unit is unreachable, or the server was rebooting
 when the timer came due — is in
 [Timers](https://github.com/monikapurpl3/breeze-core/wiki/Timers).

@@ -9,6 +9,7 @@ server offers — so nothing here requires upgrading both at once.
 
 | | | |
 |---|---|---|
+| **2.2.7** | 21 Aug 2026 | the sleep timer, cat facts while loading, native licences |
 | **2.2.6** | 16 Aug 2026 | the outdoor sensor, finally used: indoor/outdoor/target bar |
 | **2.2.5** | 16 Aug 2026 | multiple servers, and the Nerd screen |
 | **2.2.1** | 15 Aug 2026 | Android Auto actually appears in the car |
@@ -24,7 +25,7 @@ server offers — so nothing here requires upgrading both at once.
 
 ---
 
-## Unreleased, on `main`
+## 2.2.7 — 21 August 2026
 
 - **A sleep timer.** An hourglass beside the power switch: pick how long the unit
   stays on and the *server* turns it off, so it works with the phone away. Asks
