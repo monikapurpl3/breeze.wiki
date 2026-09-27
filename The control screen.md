@@ -16,7 +16,8 @@ no scrolling, tinted to the active mode.
 - **Power** — a big switch in the header: **faintly red when off, faintly green
   when on**, so the unit's state is never in doubt.
 - **The hourglass**, just left of the power switch — a
-  [sleep timer](#the-sleep-timer).
+  [sleep timer](#the-sleep-timer), and with Breeze Core 4.2.0 a
+  [scheduled start](#switching-on-later) as well.
 
 ## How it stays in sync
 
@@ -79,6 +80,36 @@ and failing. Server-side
 behaviour — what happens if the unit is unreachable, or the server was rebooting
 when the timer came due — is in
 [Timers](https://github.com/monikapurpl3/breeze-core/wiki/Timers).
+
+## Switching on later
+
+*Breeze 2.3.0, with Breeze Core 4.2.0 or newer.*
+
+The same sheet has a second half, **Turn on later**: pick a day — today,
+tomorrow, or up to 30 days ahead — and a time, and the server switches the unit
+on then, in the mode and at the temperature it last had. "Off tonight, on before
+I'm home" is one of each.
+
+- **The day and the time are the server's.** The app asks for "in 3 days at
+  07:30" and the server works out the moment, for the same reason the sleep timer
+  asks for minutes. For most people that is their own clock. A server in a
+  container without `TZ` set runs on UTC, and then 07:30 means 07:30 UTC.
+- **A unit has one of each.** A new start replaces the unit's start and leaves
+  its sleep timer alone, and the other way round.
+- **While one waits**, an alarm clock sits beside the hourglass, with the day or
+  time when there is room for it: "18:05" today, "Tue" this week, "29 Sep"
+  beyond. The unit's name comes first, so with both timers pending the start
+  shows as the alarm clock alone, beside the countdown. The sheet says it in full —
+  "Turning on Tue 29 Sep at 07:30" — opens on that day and time, so changing one
+  keeps the other, and offers to cancel it.
+- **A time already gone today is refused**, and the app shows the server's
+  reason.
+- **If the server was down at the moment** and comes back more than 15 minutes
+  late, the start is dropped rather than switching the unit on hours late.
+
+It only appears when the server advertises the `timer_at` feature; with an older
+server the sheet is exactly what it was. Server side:
+[Timers](https://github.com/monikapurpl3/breeze-core-native/wiki/Timers).
 
 ## While it loads
 

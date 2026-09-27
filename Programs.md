@@ -38,3 +38,7 @@ the points.
 than in here. A program is a standing intention that keeps applying; a timer
 exists to happen once and then stop existing, so the server keeps them apart —
 [Timers](https://github.com/monikapurpl3/breeze-core/wiki/Timers).
+
+The same goes for a one-off start, "on in 3 days at 07:30": it is in the same
+sheet, as [switching on later](The-control-screen#switching-on-later). Anything
+that repeats is a schedule, in here.

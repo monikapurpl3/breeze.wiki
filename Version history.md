@@ -9,6 +9,7 @@ server offers — so nothing here requires upgrading both at once.
 
 | | | |
 |---|---|---|
+| **2.3.0** | 27 Sep 2026 | turn a unit on later, from the timer sheet |
 | **2.2.7** | 21 Aug 2026 | the sleep timer, cat facts while loading, native licences |
 | **2.2.6** | 16 Aug 2026 | the outdoor sensor, finally used: indoor/outdoor/target bar |
 | **2.2.5** | 16 Aug 2026 | multiple servers, and the Nerd screen |
@@ -24,6 +25,18 @@ server offers — so nothing here requires upgrading both at once.
 | **1.0.1** | 4 Jul 2026 | the first build |
 
 ---
+
+## 2.3.0 — 27 September 2026
+
+- **Turn a unit on later.** The timer sheet has a second half: a day, up to 30
+  days ahead, and a time, and the server switches the unit on then. A unit can
+  have a sleep timer and a start at once, and an alarm clock beside the
+  hourglass shows the start. Needs Breeze Core 4.2.0; with an older server the
+  sheet is as it was. See
+  [the control screen](The-control-screen#switching-on-later).
+- **"Add a server" opens on top**, not underneath Settings, where it only
+  appeared once Settings was closed. Switching to a server that needs pairing
+  again, or forgetting the last one, goes straight to the right screen too.
 
 ## 2.2.7 — 21 August 2026
 
