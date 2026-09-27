@@ -12,7 +12,7 @@ server offers — so nothing here requires upgrading both at once.
 | **2.2.7** | 21 Aug 2026 | the sleep timer, cat facts while loading, native licences |
 | **2.2.6** | 16 Aug 2026 | the outdoor sensor, finally used: indoor/outdoor/target bar |
 | **2.2.5** | 16 Aug 2026 | multiple servers, and the Nerd screen |
-| **2.2.1** | 15 Aug 2026 | Android Auto actually appears in the car |
+| **2.2.1** | 15 Aug 2026 | Android Auto actually appears (in the Desktop Head Unit) |
 | **2.2.0** | 15 Aug 2026 | haptics that exist, generated device names, a welcome screen that welcomes |
 | **2.1.2** | 14 Aug 2026 | the car app was invisible: IOT is Automotive-only |
 | **2.1.1** | 13 Aug 2026 | the bug that locked people out, and Android Auto |
@@ -81,9 +81,11 @@ timeout — a build used to leave a ~5 GB JVM resident long after it finished.
 
 ## 2.2.1 — 15 August 2026
 
-**The Android Auto surface now actually appears in the car.** It never had: on a
-phone with Auto's developer mode *and* unknown sources enabled, Breeze was simply
-absent from the launcher with nothing in any log.
+**The Android Auto surface now actually appears** — in the Desktop Head Unit.
+It never had: on a phone with Auto's developer mode *and* unknown sources
+enabled, Breeze was simply absent from the launcher with nothing in any log. (A
+real car has one more rule, found later: it lists car apps only when they were
+installed from Google Play. See [Android Auto](Android-Auto).)
 
 Through 2.2.0 the service declared its two categories as **two separate
 `<intent-filter>` blocks**. Both resolve fine in `PackageManager` — either category

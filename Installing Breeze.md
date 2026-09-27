@@ -12,6 +12,10 @@ adb install -r Breeze-2.2.6.apk        # USB debugging on
 …or copy the `.apk` to the phone and open it, allowing *install unknown apps* for
 your browser or file manager.
 
+**Android Auto in a real car is the one exception:** a car lists Breeze only when
+it was installed from Google Play, so for that, see
+[Android Auto](Android-Auto#in-a-real-car-only-from-google-play).
+
 **Requirements:** Android 7.0 (API 24) or newer. That is all — the app has two
 permissions, internet and vibrate.
 
