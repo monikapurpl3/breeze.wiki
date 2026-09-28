@@ -38,7 +38,7 @@ the server's scheduler; the Nerd screen needs ≥ 3.0.5.
 | know how credentials are held | [Security](Security) |
 | work on the app | [Architecture](Architecture) · [Building and releasing](Building-and-releasing) |
 | see what each release changed | [Version history](Version-history) |
-| ask about iOS | [iOS port (plan)](iOS-port-plan) |
+| try it on an iPhone (untested) | [iOS](iOS) |
 
 ## What it gives you
 

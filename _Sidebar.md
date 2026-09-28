@@ -19,7 +19,7 @@
 - [Security](Security)
 - [Architecture](Architecture)
 - [Building and releasing](Building-and-releasing)
-- [iOS port (plan)](iOS-port-plan)
+- [iOS (untested)](iOS)
 
 **The server**
 - [Breeze Core ↗](https://github.com/monikapurpl3/breeze-core)

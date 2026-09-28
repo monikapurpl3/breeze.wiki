@@ -30,7 +30,7 @@ difference is most of the list.
 - It **needs a [Breeze Core](https://github.com/monikapurpl3/breeze-core) server**
   on your network — a Pi, NAS or old laptop is plenty, but somebody has to run it.
 - **Android only.** Other platforms get the server's web panel. There is an
-  [iOS plan](iOS-port-plan), not an iOS app.
+  [untested iOS build](iOS), not an iOS release.
 - **Away from home you need a VPN**, or a reverse proxy you have secured —
   nothing is exposed to the internet for you.
 - **Pairing takes an admin on the LAN.** That is the point, and it is still a step
