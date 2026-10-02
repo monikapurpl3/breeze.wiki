@@ -6,19 +6,23 @@ Breeze, and GitHub builds it into an IPA on every push. Nobody has run it on an
 iPhone yet: the maintainer does not have one. It compiles, and its analysis and
 tests pass. That is all that is known so far.
 
-It is not a release. Released Breeze is Android only, and the branch gets no
-new features until the iOS build is proven on a real phone.
+The IPA rides along on the Android release of the same version, marked
+untested. Breeze is still an Android app first, and the branch gets no new
+features until the iOS build is proven on a real phone.
 
 ## Getting the IPA
 
-1. Open the [iOS workflow's runs on the `ios`
-   branch](https://github.com/monikapurpl3/breeze/actions/workflows/ios.yml?query=branch%3Aios)
-   and pick the newest green one. Downloading needs a GitHub account.
-2. Under **Artifacts**, download `breeze-<version>-unsigned.ipa` and its
-   `.sha256`, and check one against the other.
+Download `breeze-<version>-unsigned.ipa` and its `.sha256` from the
+[latest release](https://github.com/monikapurpl3/breeze/releases/latest), and
+check one against the other:
 
-Artifacts are kept for 14 days. If the newest has expired, the maintainer can
-re-run the workflow for a fresh one.
+```sh
+shasum -a 256 -c breeze-2.3.0-unsigned.ipa.sha256
+```
+
+Every push to the `ios` branch rebuilds it and replaces the IPA on that
+release, so it is always the branch's newest build, not necessarily the
+release's own commit. No GitHub account is needed.
 
 The IPA is **unsigned**. iOS will not install it until it is signed, and
 signing it is part of sideloading.
