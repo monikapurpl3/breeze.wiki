@@ -9,6 +9,7 @@ server offers — so nothing here requires upgrading both at once.
 
 | | | |
 |---|---|---|
+| **2.3.1** | 3 Oct 2026 | usable with TalkBack, Switch Access, Voice Access and large text |
 | **2.3.0** | 27 Sep 2026 | turn a unit on later, from the timer sheet |
 | **2.2.7** | 21 Aug 2026 | the sleep timer, cat facts while loading, native licences |
 | **2.2.6** | 16 Aug 2026 | the outdoor sensor, finally used: indoor/outdoor/target bar |
@@ -25,6 +26,23 @@ server offers — so nothing here requires upgrading both at once.
 | **1.0.1** | 4 Jul 2026 | the first build |
 
 ---
+
+## 2.3.1 — 3 October 2026
+
+- **Usable without seeing the screen.** It works with TalkBack, Switch Access,
+  Voice Access, large text and "Remove animations". Every control on the unit
+  screen is one named item that says how it is set: the chosen mode, each flap
+  half, fan Auto, power, eco and turbo. The sliders read in degrees and words,
+  not percent. Changes are spoken without moving focus: the target, a unit or
+  the server going offline, which unit you moved to, and the pairing code letter
+  by letter. See [the control screen](The-control-screen#accessibility).
+- **Arrows beside the unit dots**, so changing unit needs no swipe.
+- **Hold − or + to keep stepping.** The target is sent once, on release.
+- **Readable mode colours:** text in them is at least 4.5:1 contrast in both
+  themes; it fell to 1.6:1 on the light theme.
+- **Large text scrolls** the unit screen instead of cutting off its bottom.
+- **A refused change** stays on screen until OK while TalkBack is on, with the
+  failure vibration.
 
 ## 2.3.0 — 27 September 2026
 

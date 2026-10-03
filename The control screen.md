@@ -1,10 +1,12 @@
 # The control screen
 
-**One unit per screen — swipe left/right to switch.** Each unit fills the screen,
-no scrolling, tinted to the active mode.
+**One unit per screen — swipe left/right to switch**, or use the arrows either
+side of the dots below. Each unit fills the screen, tinted to the active mode,
+and scrolls only with large text (see [Accessibility](#accessibility)).
 
 - **Temperature** — a big readout with a **stepped slider** (0.5° steps) and
-  **− / +** buttons on each side for single steps.
+  **− / +** buttons on each side for single steps. Hold one to keep stepping;
+  the new target is sent once, when you let go.
 - **Indoor / outdoor** — `I: 27.0 °C  /  O: 33.0 °C` when the unit has an outdoor
   probe, above a bar showing how the three temperatures relate. See
   [the temperature bar](#the-temperature-bar) below.
@@ -18,6 +20,38 @@ no scrolling, tinted to the active mode.
 - **The hourglass**, just left of the power switch — a
   [sleep timer](#the-sleep-timer), and with Breeze Core 4.2.0 a
   [scheduled start](#switching-on-later) as well.
+
+## Accessibility
+
+The app works with TalkBack, Switch Access, Voice Access, large text and
+"Remove animations":
+
+- **Every control says what it is and how it is set.** Power, eco, turbo and
+  each flap half are switches that say whether they are on. The mode buttons
+  and fan Auto say which one is chosen. The sliders read in degrees and in
+  words ("Fan speed, medium"), not as a percentage. The − and + are "Lower
+  the target temperature" and "Raise the target temperature". Each one is a
+  single item, so Voice Access's "tap Power" lands on the switch.
+- **Changes are spoken without moving focus:**
+  - the new target temperature, whoever changed it;
+  - the unit refusing a change, and why (the message stays until you dismiss
+    it while TalkBack is on);
+  - the server or a unit becoming unreachable;
+  - which unit you swiped to ("Unit 2 of 3, Bedroom").
+- **Pairing is spoken too:** the code letter by letter, a warning 15 seconds
+  before it runs out, "Code expired", and the first load once it is approved.
+- **Moving between units** does not need a swipe: the arrows either side of the
+  dots go to the previous and next unit. Each unit's name is a heading.
+- **What you can see and touch:**
+  - text in the mode colours is darkened, or lightened in the dark theme, to at
+    least 4.5:1 contrast with what is behind it;
+  - the targets are at least 48 dp;
+  - from Android's "Large" font size up, the control screen scrolls rather than
+    cutting off the bottom.
+- **Feel:** a refused change has the two-beat failure vibration.
+
+The pairing code still expires after 60 seconds, which the server decides.
+These are checked by tests in the repository's `test/` folder.
 
 ## How it stays in sync
 
