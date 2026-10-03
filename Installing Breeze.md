@@ -3,10 +3,10 @@
 There is no Play listing: this is a self-hosted app, so you install the APK
 yourself. Grab it from the
 [releases page](https://github.com/monikapurpl3/breeze/releases/latest) or from
-the [package host](https://bolero.salataputarica.hr.eu.org/android/), then:
+[aspic](https://aspic.salataputarica.hr.eu.org/breeze/), the project's host, then:
 
 ```bash
-adb install -r Breeze-2.2.6.apk        # USB debugging on
+adb install -r Breeze-<version>.apk    # USB debugging on
 ```
 
 …or copy the `.apk` to the phone and open it, allowing *install unknown apps* for

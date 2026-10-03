@@ -41,8 +41,15 @@ plenty of RAM and want the speed back, that is `android/gradle.properties`.
 
 Releases are published on the
 [releases page](https://github.com/monikapurpl3/breeze/releases) and mirrored to
-the [package host](https://bolero.salataputarica.hr.eu.org/android/), which also
-serves a stable `breeze-latest.apk`.
+[aspic](https://aspic.salataputarica.hr.eu.org/breeze/), the project's host, whose
+page always names the current version. The mirror is published from
+[breeze-core-native](https://github.com/monikapurpl3/breeze-core-native):
+`packaging/repo/stage-app.sh` fetches the latest release, checks it against its
+checksum and the signing certificate, and every aspic publish carries it.
+
+[bolero](https://bolero.salataputarica.hr.eu.org/android/), the older host,
+still has 2.2.7 for anyone who links to it, marked outdated, and gets nothing
+new.
 
 The app and the server version **independently**: the app talks to any server
 version and feature-detects what it can use, so there is no need to upgrade both

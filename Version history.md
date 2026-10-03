@@ -1,8 +1,8 @@
 # Version history
 
 What each release actually changed, newest first. APKs are on the
-[releases page](https://github.com/monikapurpl3/breeze/releases) and the
-[package host](https://bolero.salataputarica.hr.eu.org/android/).
+[releases page](https://github.com/monikapurpl3/breeze/releases) and on
+[aspic](https://aspic.salataputarica.hr.eu.org/breeze/).
 
 The app and the server version independently — the app feature-detects what a
 server offers — so nothing here requires upgrading both at once.
