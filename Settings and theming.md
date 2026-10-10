@@ -17,7 +17,8 @@
 **Material You** dynamic colour on Android 12+: the palette comes from your
 wallpaper, and the whole app — including the
 [home-screen widgets](Home-screen-widgets) — follows it. Older devices get a teal
-fallback.
+fallback. To use a colour of your own instead, on any phone, see the Nerd
+screen's [Internal tab](Diagnostics-and-the-Nerd-screen#colours).
 
 Light and dark follow the system by default, and the override is remembered.
 Each unit's screen is additionally tinted to its **active mode**, so cool and heat

@@ -80,9 +80,13 @@ servers and the Nerd screen are all there. What is missing:
   are switched off on iOS, not broken.
 - **No Android Auto, and no CarPlay.** CarPlay needs an entitlement from Apple,
   which a free account cannot get.
-- **No Material You colours.** iOS has no wallpaper palette, so Breeze uses its
-  fixed teal palette, the one Android 11 and older get. Light and dark still
-  follow the system.
+- **No Material You colours.** iOS has no wallpaper palette, so Breeze starts
+  with its teal palette, the one Android 11 and older get. **Any other colour
+  is a setting**: tap the version in Settings seven times, open the Nerd
+  screen's **Internal** tab, and choose *My colour*: a swatch or any hex
+  colour, plus a style. See
+  [the Internal tab](Diagnostics-and-the-Nerd-screen#colours). Light and dark
+  still follow the system.
 
 ## Why is the IPA 8 MB and the APK 56?
 

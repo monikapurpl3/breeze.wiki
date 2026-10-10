@@ -12,6 +12,12 @@ that matters: returning to a server you have used before needs **no re-pairing**
 which would otherwise mean getting an admin onto *that* server's LAN — awkward
 when it is 400 km away.
 
+Each server can also have **fallback addresses**, other ways to reach that same
+server, tried when its main address can't be reached: a LAN address for a
+server you usually reach by a public name, for instance. They are set per
+server in the Nerd screen's
+[Internal tab](Diagnostics-and-the-Nerd-screen#connection).
+
 ## Migration from a single-server install
 
 An install from before 2.2.5 migrates into a profile on first launch. The

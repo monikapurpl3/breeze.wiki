@@ -10,17 +10,38 @@ server-local:
 
 ## The three kinds
 
-- **Favourites** — a saved scene: mode, setpoint, fan, swing. Apply it with one
-  tap. You can also save a favourite **from a unit's current state**, which is the
-  quickest way to keep a setting you have just dialled in by hand.
-- **Schedules** — day-of-week and time, with the settings to apply. Edited as a
-  list of entries.
-- **Curves** — a **temperature-curve builder with a live preview**: drop points
-  across the day and the app draws the shape the server will interpolate. Cooler
-  overnight, warmer before you wake, cooler again through the afternoon.
+- **Favourites**: a saved scene (power, mode, temperature, fan, flaps, eco and
+  turbo), applied with one tap of its play button in the list.
+- **Schedules**: scenes at set times on the days you pick. Each time is a card
+  with the time in large type (tap it to change it), seven round day buttons
+  (none picked means every day), and the scene summed up in coloured pills,
+  with the scene itself a tap away. A new time starts as a copy of the last
+  one, which is usually what a morning-and-evening schedule wants.
+- **Curves**: a target temperature that follows the day. The chart shows the
+  whole 24 hours, **through midnight**, the way the server interpolates it: a
+  point at 22:00 leads into one at 02:00 rather than stopping at the edge of the
+  day. Each point is a time and a − / + stepper, and a new point starts where
+  the line already is at that time, so adding one changes nothing until you
+  move it. Cooler overnight, warmer before you wake.
 
-Each program targets one or more units, so a single schedule can drive the whole
-flat or one room.
+Scenes are set with **the control screen's own controls**: the same mode
+picker, temperature, fan, flaps, eco and turbo, in the same colours, with the
+same names for a screen reader.
+
+Each program targets one or more units, or **All units**, so a single schedule
+can drive the whole flat or one room.
+
+## The list
+
+Programs are grouped into favourites, schedules and curves, each with a line
+saying what it does (a small chart for a curve) and which units it covers.
+Schedules and curves have an on/off switch, which is the server's: off keeps
+the program but stops the scheduler acting on it. Favourites have none, because
+a favourite applies the same either way. Deleting asks first, since it removes
+the program for every phone.
+
+To see a program exactly as the server stores it, the Nerd screen shows them
+all as JSON: [the Internal tab](Diagnostics-and-the-Nerd-screen#what-the-server-holds).
 
 ## Requirements
 

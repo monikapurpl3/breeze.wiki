@@ -9,6 +9,7 @@ server offers — so nothing here requires upgrading both at once.
 
 | | | |
 |---|---|---|
+| **2.4.0** | 10 Oct 2026 | programs redone with the control screen's controls; internal configuration |
 | **2.3.1** | 3 Oct 2026 | usable with TalkBack, Switch Access, Voice Access and large text |
 | **2.3.0** | 27 Sep 2026 | turn a unit on later, from the timer sheet |
 | **2.2.7** | 21 Aug 2026 | the sleep timer, cat facts while loading, native licences |
@@ -26,6 +27,22 @@ server offers — so nothing here requires upgrading both at once.
 | **1.0.1** | 4 Jul 2026 | the first build |
 
 ---
+
+## 2.4.0 — 10 October 2026
+
+- **Programs, redone.** Favourites, schedules and curves were a column of plain
+  chips, sliders and switches. Scenes are set with the control screen's own
+  controls now. Schedules are cards of times with round day buttons, and
+  curves show the whole day, through midnight. The list is grouped by kind,
+  with Apply on favourites. See [Programs](Programs).
+- **The kind picker no longer breaks its labels**: on narrower phones
+  "Favourite" wrapped with its last letter on a line of its own.
+- **Internal configuration**, on a new tab of the Nerd screen: your own
+  colours, fallback addresses for a server, pairing again with v1 or v2, unit
+  IPs and latency on screen, programs and timers as JSON, and your own cat
+  facts. See [the Internal tab](Diagnostics-and-the-Nerd-screen#the-internal-tab).
+- **iOS** gets the same app again, and with it a colour of your own: see
+  [iOS](iOS).
 
 ## 2.3.1 — 3 October 2026
 
