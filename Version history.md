@@ -9,6 +9,7 @@ server offers — so nothing here requires upgrading both at once.
 
 | | | |
 |---|---|---|
+| **2.4.1** | 10 Oct 2026 | fallback addresses: the main one retried every two minutes, not before every request |
 | **2.4.0** | 10 Oct 2026 | programs redone with the control screen's controls; internal configuration |
 | **2.3.1** | 3 Oct 2026 | usable with TalkBack, Switch Access, Voice Access and large text |
 | **2.3.0** | 27 Sep 2026 | turn a unit on later, from the timer sheet |
@@ -27,6 +28,14 @@ server offers — so nothing here requires upgrading both at once.
 | **1.0.1** | 4 Jul 2026 | the first build |
 
 ---
+
+## 2.4.1 — 10 October 2026
+
+- **Fallback addresses, fixed.** With the main address down for more than two
+  minutes, 2.4.0 tried it again before every request, adding three seconds to
+  each. It now gets one short try every two minutes, as
+  [described](Diagnostics-and-the-Nerd-screen#connection). Nothing else
+  changed.
 
 ## 2.4.0 — 10 October 2026
 
