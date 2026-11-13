@@ -6,6 +6,8 @@
   [temperature bar](The-control-screen#the-temperature-bar) computes its geometry
   in Celsius so proportions are identical either way.
 - **Theme** — light, dark, or follow the system.
+- **Pure black** — whenever the dark theme shows, the backgrounds are black
+  rather than dark grey, with Material You or a colour of your own alike.
 - **Beep on control** — off by default, so a 3 a.m. setpoint change is silent.
   Needs Breeze Core ≥ 3.0.0, where `beep` became an optional control field.
 - **Licences** — the open-source licences of every dependency.

@@ -2,7 +2,9 @@
 
 **One unit per screen — swipe left/right to switch**, or use the arrows either
 side of the dots below. Each unit fills the screen, tinted to the active mode,
-and scrolls only with large text (see [Accessibility](#accessibility)).
+and scrolls only with large text (see [Accessibility](#accessibility)). On a
+tablet or an open foldable the units are listed beside it instead: see
+[Bigger screens](#bigger-screens).
 
 - **Temperature** — a big readout with a **stepped slider** (0.5° steps) and
   **− / +** buttons on each side for single steps. Hold one to keep stepping;
@@ -20,6 +22,26 @@ and scrolls only with large text (see [Accessibility](#accessibility)).
 - **The hourglass**, just left of the power switch — a
   [sleep timer](#the-sleep-timer), and with Breeze Core 4.2.0 a
   [scheduled start](#switching-on-later) as well.
+
+## Bigger screens
+
+The layout follows the room the app has, not the kind of device, so a tablet
+in split screen is laid out like a phone.
+
+- **A phone on its side** shows the temperature on the left and the controls
+  beside it.
+- **A tablet, either way up, or an open foldable** lists your units beside the
+  one you chose, each with its mode, target and indoor temperature. Tap
+  another to switch; the app remembers it, as it does the unit you swiped to.
+- **A book-style foldable bent part way** puts the list on one side of the
+  fold and the unit on the other, rather than either across it.
+- **The unit fills the space.** On a tablet every control grows into it:
+  taller mode tiles, flaps, eco and turbo, the fan on a card of its own,
+  thicker sliders, and a temperature readout as big as there is room for. An
+  open foldable draws the same controls bigger, with a little room kept
+  between them.
+
+From Android's "Large" font size up, the unit scrolls instead, as on a phone.
 
 ## Accessibility
 

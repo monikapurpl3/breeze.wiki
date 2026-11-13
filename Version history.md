@@ -9,6 +9,7 @@ server offers — so nothing here requires upgrading both at once.
 
 | | | |
 |---|---|---|
+| **2.5.0** | 13 Nov 2026 | pure black; tablets, foldables and phones on their side |
 | **2.4.1** | 10 Oct 2026 | fallback addresses: the main one retried every two minutes, not before every request |
 | **2.4.0** | 10 Oct 2026 | programs redone with the control screen's controls; internal configuration |
 | **2.3.1** | 3 Oct 2026 | usable with TalkBack, Switch Access, Voice Access and large text |
@@ -28,6 +29,21 @@ server offers — so nothing here requires upgrading both at once.
 | **1.0.1** | 4 Jul 2026 | the first build |
 
 ---
+
+## 2.5.0 — 13 November 2026
+
+- **Pure black.** A switch under Theme in Settings: whenever the dark theme
+  shows, the backgrounds go black, with Material You or a colour of your own.
+  See [Settings and theming](Settings-and-theming).
+- **Tablets and open foldables** list the units beside the one you are
+  controlling. A foldable bent part way puts the list and the unit either side
+  of the fold.
+- **A tablet uses the whole screen:** every control bigger and thicker, and a
+  temperature readout that grows into the room there is. An open foldable gets
+  the same controls drawn bigger, with room between them.
+- **A phone on its side** shows the temperature beside the controls.
+- Phones held upright look as they did. See
+  [Bigger screens](The-control-screen#bigger-screens).
 
 ## 2.4.1 — 10 October 2026
 
