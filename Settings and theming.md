@@ -5,14 +5,38 @@
 - **°C / °F** — display only; the wire and the server stay Celsius, and the
   [temperature bar](The-control-screen#the-temperature-bar) computes its geometry
   in Celsius so proportions are identical either way.
+- **Language** — the phone's, or one of seven. See [Language](#language).
 - **Theme** — light, dark, or follow the system.
-- **Pure black** — whenever the dark theme shows, the backgrounds are black
+- **AMOLED Black** — whenever the dark theme shows, the backgrounds are black
   rather than dark grey, with Material You or a colour of your own alike.
 - **Beep on control** — off by default, so a 3 a.m. setpoint change is silent.
   Needs Breeze Core ≥ 3.0.0, where `beep` became an optional control field.
 - **Licences** — the open-source licences of every dependency.
 - **About** — the version number. Tap it seven times for
   [the Nerd screen](Diagnostics-and-the-Nerd-screen#the-nerd-screen).
+
+## Language
+
+Breeze speaks English, Croatian, Serbian (in Cyrillic), Slovenian, French,
+Italian and Chinese (Simplified). **Settings → Display → Language** lists each
+by its own name, so you can find yours even if the current language is one
+you cannot read. **System default** follows the phone, or English when the
+phone's language is none of the seven.
+
+- Numbers take the language's decimal separator: **23,5 °C** in Croatian,
+  Serbian, Slovenian, French and Italian. That is display only; the server
+  is always sent a dot.
+- On **Android 13 and newer** the choice is also Android's own per-app
+  language (Settings → Apps → Breeze → Language), so the
+  [home-screen widget](Home-screen-widgets) and [Android Auto](Android-Auto)
+  follow it. On older Android they follow the phone's language.
+- The [Nerd screen](Diagnostics-and-the-Nerd-screen#the-nerd-screen) is
+  translated too, playfully: Štreber, Штребер, Geek, Secchione, 极客.
+- What the server sends stays as it is: unit names, and the technical detail
+  of an error, inside a translated sentence.
+
+The translations live in `lib/l10n`, with a glossary of the terms and tone
+for each language. Corrections are welcome as an issue or a pull request.
 
 ## Theming
 

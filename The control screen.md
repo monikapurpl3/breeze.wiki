@@ -108,6 +108,15 @@ things get added:
 The temperature slider ticks only when the value **crosses a notch**, not on every
 pixel of the drag.
 
+**On Android these come from the vibrator itself** (2.6.0+), as Android's own
+tick, click, heavy-click and double-click effects. Until 2.6.0 they went
+through Android's touch-feedback path, which the phone's **"Touch
+interactions" vibration** silences, while still reporting that it had
+vibrated. On a phone with that switched off there were no haptics at all.
+The phone's vibration intensity and silent mode still apply, and so does
+Breeze's own switch, on the
+[Internal tab](Diagnostics-and-the-Nerd-screen#display-and-feel).
+
 ## The sleep timer
 
 The hourglass beside the power switch: tap it, pick how long the unit should stay

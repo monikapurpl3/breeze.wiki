@@ -9,6 +9,7 @@ server offers — so nothing here requires upgrading both at once.
 
 | | | |
 |---|---|---|
+| **2.6.0** | 15 Nov 2026 | six more languages; haptics that work with touch vibration off; Flutter 3.50 |
 | **2.5.0** | 13 Nov 2026 | pure black; tablets, foldables and phones on their side |
 | **2.4.1** | 10 Oct 2026 | fallback addresses: the main one retried every two minutes, not before every request |
 | **2.4.0** | 10 Oct 2026 | programs redone with the control screen's controls; internal configuration |
@@ -29,6 +30,23 @@ server offers — so nothing here requires upgrading both at once.
 | **1.0.1** | 4 Jul 2026 | the first build |
 
 ---
+
+## 2.6.0 — 15 November 2026
+
+- **Six more languages:** Croatian, Serbian (Cyrillic), Slovenian, French,
+  Italian and Chinese (Simplified). Every screen is translated, and so are
+  the home-screen widget and Android Auto. Pick one in Settings, or let
+  Breeze follow the phone. See [Language](Settings-and-theming#language).
+- **Haptics with "Touch interactions" off.** Breeze used Android's
+  touch-feedback path, which that phone setting silences, while still
+  telling the app it had vibrated. On those phones there were no haptics at
+  all. Breeze now drives the vibrator itself. See
+  [Haptics](The-control-screen#haptics).
+- **One vibration per tap:** every control fired a second, fainter one that
+  cut its own short.
+- **Pure black is "AMOLED Black".**
+- Flutter 3.50 with the standalone Material package, and every dependency
+  current. Needs Android 7.0 or newer, up from 6.0; pairings are kept.
 
 ## 2.5.0 — 13 November 2026
 

@@ -31,6 +31,8 @@ The About row in Settings is just a version number. **Tap it seven times** — t
 gesture Android uses for developer options, with a countdown for the last three —
 and you get two tabs: **System**, everything the app knows about itself and the
 server, and **Internal**, [settings nothing else shows](#the-internal-tab).
+In the other languages the screen and the countdown to it say Štreber,
+Штребер, Geek, Secchione or 极客 instead.
 
 The System tab:
 
