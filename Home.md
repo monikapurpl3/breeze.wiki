@@ -9,11 +9,7 @@ Branding is deliberately generic: on first launch it asks for a server address
 and an access key, and reveals nothing about the backend.
 
 <p align="center">
-  <img src="https://imlink.salataputarica.hr.eu.org/h/8avU8kcP8FXRYAVwdw8Y6RMj7JW7bwcZzRXwQRZB.png" alt="The control screen in the dark theme: the living room cooling to 23.5°, fan high, vertical flap, turbo on" width="170">
-  <img src="https://imlink.salataputarica.hr.eu.org/h/Hc7QtbbgHYFiYRehd9ldenU3L3LgSBLRS5y8A8r0.png" alt="The control screen in the light theme: the bedroom heating to 22°, fan low, both flaps, eco on" width="170">
-  <img src="https://imlink.salataputarica.hr.eu.org/h/8rRuAZOUbIoGxxZFC6PmIalKld8Nsncw2wSSyjzn.png" alt="The control screen in AMOLED Black: the back room drying at 24°, fan on auto, horizontal flap, a sleep timer with 1 h 30 min left" width="170">
-  <img src="https://imlink.salataputarica.hr.eu.org/h/yCUmaKqTJvi8Scsl9DPegu3BY8tpcdotPu4Dzldg.png" alt="The timer sheet: turn the unit off later, or on at a set day and time" width="170">
-  <img src="https://imlink.salataputarica.hr.eu.org/h/Ym3mzlCZ8IZUHPYIbuySu4ENszsEslCL4Hp9kunk.png" alt="Settings: server, this device, language, theme, AMOLED Black, temperature unit, beep" width="170">
+  <img src="https://imlink.salataputarica.hr.eu.org/h/cgAwNDrxwfZFMUk9Yaa3DnDA4Dd7lYGJc3VKRP1K.png" alt="Breeze 2.6.1: the living room cooling in the dark theme (fan high, vertical flap, turbo), the bedroom heating in the light theme (fan low, both flaps, eco), the back room drying in AMOLED Black (fan auto, horizontal flap, a sleep timer), the timer sheet, and Settings" width="900">
 </p>
 
 ## It needs a server

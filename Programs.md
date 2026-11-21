@@ -25,9 +25,7 @@ server-local:
   move it. Cooler overnight, warmer before you wake.
 
 <p align="center">
-  <img src="https://imlink.salataputarica.hr.eu.org/h/o8YestDOXc5LxW5u1LnsS1hg0ThXDItCABywmu64.png" alt="Editing a favourite, dark theme: the scene with the control screen's own controls" width="220">
-  <img src="https://imlink.salataputarica.hr.eu.org/h/oUlgh5NadjPrBMuMf8HUtBiyg9M6omahgiPTTuzG.png" alt="Editing a schedule, light theme: a time card with the days picked" width="220">
-  <img src="https://imlink.salataputarica.hr.eu.org/h/ISx2oIYU4mxHaDMEF5N4FMpIvkl006bFDSG0xmjI.png" alt="Editing a curve, AMOLED Black: the target temperature through the day, through midnight" width="220">
+  <img src="https://imlink.salataputarica.hr.eu.org/h/vgxSPowDBPLwqBFuHs9QpoNHlVdbJ18Xl9kPDx7o.png" alt="Editing a favourite (dark), a schedule (light) and a curve through the day (AMOLED Black)" width="660">
   <br><sub>A favourite, a schedule and a curve.</sub>
 </p>
 
