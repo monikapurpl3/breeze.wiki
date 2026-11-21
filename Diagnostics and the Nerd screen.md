@@ -66,6 +66,10 @@ or for seeing what the app is doing.
 
 ### Colours
 
+<p align="center">
+  <img src="https://imlink.salataputarica.hr.eu.org/h/19uo4vyVtjsSTA4PpfSV6cO03SArz4F2p26gysNy.png" alt="The Internal tab, dark theme: Colours, Material You or a colour of your own" width="240">
+</p>
+
 - **Material You**, the default: the wallpaper's palette on Android 12 and
   newer, teal everywhere else.
 - **My colour**: one of twelve swatches, or any colour as a hex code, used
@@ -79,6 +83,10 @@ control screen keep their meaning; they are blended slightly towards whatever
 the main colour is, as they always were.
 
 ### Connection
+
+<p align="center">
+  <img src="https://imlink.salataputarica.hr.eu.org/h/kwZCWePeOCOlGmxAk2XDhI0eKEEe9aNT6o2q325k.png" alt="The Internal tab, AMOLED Black: Connection, fallback addresses, LAN addresses, the timeout and live updates" width="240">
+</p>
 
 These belong to the server in use and are kept with its pairing, so each
 [saved server](Multiple-servers) has its own.
@@ -105,6 +113,10 @@ These belong to the server in use and are kept with its pairing, so each
 
 ### Pairing
 
+<p align="center">
+  <img src="https://imlink.salataputarica.hr.eu.org/h/UzXG7zDNVynSbdmV3M376rueFb6fO5gOXP5exhcT.png" alt="The Internal tab, dark theme: Pairing, this device and how it signs in" width="240">
+</p>
+
 The tab shows this device's name and how it signs in: v2, requests signed with
 an Ed25519 key that never leaves the phone, or v1, a bearer token.
 
@@ -117,6 +129,10 @@ accepts v2 refuses a v1 pairing, and the tab says so.
 
 ### Display and feel
 
+<p align="center">
+  <img src="https://imlink.salataputarica.hr.eu.org/h/eBFIIoQIblaKa1mW5PIug2cfn1pGZ6NF6uNFflSU.png" alt="The Internal tab, AMOLED Black: Display and feel, IP addresses, latency and vibration" width="240">
+</p>
+
 - **Show each unit's IP address**, under its name on the control screen.
 - **Show latency at the top**: beside *Breeze*, the round-trip time to the
   server, and the address in use whenever a fallback is answering. Measured
@@ -125,6 +141,10 @@ accepts v2 refuses a v1 pairing, and the tab says so.
 - **Vibration**: the haptics, on or off.
 
 ### What the server holds
+
+<p align="center">
+  <img src="https://imlink.salataputarica.hr.eu.org/h/RlaYHCFDqVyjnTkQGGP38CwXhlXUsQLYL0KRDREy.png" alt="The Internal tab, dark theme: What the server holds, Cat facts, and Reset" width="240">
+</p>
 
 The programs (favourites, schedules and curves, with a chip to show one kind)
 and the pending timers (sleep timers and scheduled starts), as the JSON the

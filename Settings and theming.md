@@ -15,6 +15,10 @@
 - **About** — the version number. Tap it seven times for
   [the Nerd screen](Diagnostics-and-the-Nerd-screen#the-nerd-screen).
 
+<p align="center">
+  <img src="https://imlink.salataputarica.hr.eu.org/h/Ym3mzlCZ8IZUHPYIbuySu4ENszsEslCL4Hp9kunk.png" alt="Settings: server, this device, language, theme, AMOLED Black, temperature unit, beep" width="240">
+</p>
+
 ## Language
 
 Breeze speaks English, Croatian, Serbian (in Cyrillic), Slovenian, French,
@@ -49,3 +53,10 @@ screen's [Internal tab](Diagnostics-and-the-Nerd-screen#colours).
 Light and dark follow the system by default, and the override is remembered.
 Each unit's screen is additionally tinted to its **active mode**, so cool and heat
 do not look alike at a glance.
+
+<p align="center">
+  <img src="https://imlink.salataputarica.hr.eu.org/h/Hc7QtbbgHYFiYRehd9ldenU3L3LgSBLRS5y8A8r0.png" alt="The control screen in the light theme: the bedroom heating to 22°, fan low, both flaps, eco on" width="220">
+  <img src="https://imlink.salataputarica.hr.eu.org/h/8avU8kcP8FXRYAVwdw8Y6RMj7JW7bwcZzRXwQRZB.png" alt="The control screen in the dark theme: the living room cooling to 23.5°, fan high, vertical flap, turbo on" width="220">
+  <img src="https://imlink.salataputarica.hr.eu.org/h/8rRuAZOUbIoGxxZFC6PmIalKld8Nsncw2wSSyjzn.png" alt="The control screen in AMOLED Black: the back room drying at 24°, fan on auto, horizontal flap, a sleep timer with 1 h 30 min left" width="220">
+  <br><sub>Light, dark and AMOLED Black, each room tinted to its mode.</sub>
+</p>

@@ -9,6 +9,7 @@ server offers — so nothing here requires upgrading both at once.
 
 | | | |
 |---|---|---|
+| **2.6.1** | 21 Nov 2026 | the control screen scrolls on short screens instead of cutting off |
 | **2.6.0** | 15 Nov 2026 | six more languages; haptics that work with touch vibration off; Flutter 3.50 |
 | **2.5.0** | 13 Nov 2026 | pure black; tablets, foldables and phones on their side |
 | **2.4.1** | 10 Oct 2026 | fallback addresses: the main one retried every two minutes, not before every request |
@@ -30,6 +31,18 @@ server offers — so nothing here requires upgrading both at once.
 | **1.0.1** | 4 Jul 2026 | the first build |
 
 ---
+
+## 2.6.1 — 21 November 2026
+
+- **Nothing cut off on shorter screens.** On a phone with three-button
+  navigation, in split screen, or on an open foldable, the bottom of the
+  control screen (eco and turbo, and on the smallest phones the flaps too)
+  was cut off and out of reach. It now scrolls whenever it is taller than
+  the window, as it already did with large text. Where it fits, nothing
+  changed. See [The control screen](The-control-screen).
+- **An open foldable keeps its own layout** with the status bar and the
+  taskbar showing, instead of falling back to a phone's. See
+  [Bigger screens](The-control-screen#bigger-screens).
 
 ## 2.6.0 — 15 November 2026
 

@@ -7,6 +7,10 @@ testing.
 **Settings → Server** lists them all: switch, rename, add another, or forget one
 without touching the rest.
 
+<p align="center">
+  <img src="https://imlink.salataputarica.hr.eu.org/h/jSjwnaiTk03k5WzA4guA66ggHR65wJOeQrUVfDIN.png" alt="Settings, Server: the saved server, paired with v2, and Add a server" width="240">
+</p>
+
 Each server keeps **its own credential** in the Android Keystore. That is the part
 that matters: returning to a server you have used before needs **no re-pairing**,
 which would otherwise mean getting an admin onto *that* server's LAN — awkward

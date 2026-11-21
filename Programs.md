@@ -24,6 +24,13 @@ server-local:
   the line already is at that time, so adding one changes nothing until you
   move it. Cooler overnight, warmer before you wake.
 
+<p align="center">
+  <img src="https://imlink.salataputarica.hr.eu.org/h/o8YestDOXc5LxW5u1LnsS1hg0ThXDItCABywmu64.png" alt="Editing a favourite, dark theme: the scene with the control screen's own controls" width="220">
+  <img src="https://imlink.salataputarica.hr.eu.org/h/oUlgh5NadjPrBMuMf8HUtBiyg9M6omahgiPTTuzG.png" alt="Editing a schedule, light theme: a time card with the days picked" width="220">
+  <img src="https://imlink.salataputarica.hr.eu.org/h/ISx2oIYU4mxHaDMEF5N4FMpIvkl006bFDSG0xmjI.png" alt="Editing a curve, AMOLED Black: the target temperature through the day, through midnight" width="220">
+  <br><sub>A favourite, a schedule and a curve.</sub>
+</p>
+
 Scenes are set with **the control screen's own controls**: the same mode
 picker, temperature, fan, flaps, eco and turbo, in the same colours, with the
 same names for a screen reader.
@@ -39,6 +46,10 @@ Schedules and curves have an on/off switch, which is the server's: off keeps
 the program but stops the scheduler acting on it. Favourites have none, because
 a favourite applies the same either way. Deleting asks first, since it removes
 the program for every phone.
+
+<p align="center">
+  <img src="https://imlink.salataputarica.hr.eu.org/h/2tB7zKh4BDlZhcHg4WWtLcp9ZjKwqjQN5xzTC5Cl.png" alt="The Programs list: a favourite with its play button, a schedule and a curve with their switches" width="240">
+</p>
 
 To see a program exactly as the server stores it, the Nerd screen shows them
 all as JSON: [the Internal tab](Diagnostics-and-the-Nerd-screen#what-the-server-holds).

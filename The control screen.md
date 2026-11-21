@@ -2,9 +2,18 @@
 
 **One unit per screen — swipe left/right to switch**, or use the arrows either
 side of the dots below. Each unit fills the screen, tinted to the active mode,
-and scrolls only with large text (see [Accessibility](#accessibility)). On a
-tablet or an open foldable the units are listed beside it instead: see
+and scrolls only when it does not fit: with large text (see
+[Accessibility](#accessibility)), or in a window too short for it, such as a
+phone with three-button navigation or split screen. On a tablet or an open
+foldable the units are listed beside it instead: see
 [Bigger screens](#bigger-screens).
+
+<p align="center">
+  <img src="https://imlink.salataputarica.hr.eu.org/h/8avU8kcP8FXRYAVwdw8Y6RMj7JW7bwcZzRXwQRZB.png" alt="The control screen in the dark theme: the living room cooling to 23.5°, fan high, vertical flap, turbo on" width="220">
+  <img src="https://imlink.salataputarica.hr.eu.org/h/Hc7QtbbgHYFiYRehd9ldenU3L3LgSBLRS5y8A8r0.png" alt="The control screen in the light theme: the bedroom heating to 22°, fan low, both flaps, eco on" width="220">
+  <img src="https://imlink.salataputarica.hr.eu.org/h/8rRuAZOUbIoGxxZFC6PmIalKld8Nsncw2wSSyjzn.png" alt="The control screen in AMOLED Black: the back room drying at 24°, fan on auto, horizontal flap, a sleep timer with 1 h 30 min left" width="220">
+  <br><sub>Three rooms, three themes: every control shows a different setting.</sub>
+</p>
 
 - **Temperature** — a big readout with a **stepped slider** (0.5° steps) and
   **− / +** buttons on each side for single steps. Hold one to keep stepping;
@@ -41,6 +50,23 @@ in split screen is laid out like a phone.
   open foldable draws the same controls bigger, with a little room kept
   between them.
 
+<p align="center">
+  <img src="https://imlink.salataputarica.hr.eu.org/h/8jxBCqF9lC1nXzfG7n3Llv1pZ37lQMMP2XbFvjtb.png" alt="A tablet on its side, dark theme: the rooms listed beside the living room, its controls large" width="440">
+  <img src="https://imlink.salataputarica.hr.eu.org/h/Mm6c8MgwN0wlLN5lh6dKmoSs2xLH4sV5zxh1MH9C.png" alt="An open foldable in AMOLED Black: the rooms beside the back room" width="330">
+  <br><sub>A tablet on its side, and an open foldable.</sub>
+</p>
+
+<p align="center">
+  <img src="https://imlink.salataputarica.hr.eu.org/h/xrtcgf5ZB4pl7JSCEphQZkJWLiSLoTjlXjhjz8yl.png" alt="A tablet upright, light theme: the rooms beside the bedroom" width="220">
+  <img src="https://imlink.salataputarica.hr.eu.org/h/GZPKv4QiO4OViM6mTVnhBVZPvdz38WI8l9tziSsy.png" alt="A foldable bent like a book: the rooms on one side of the fold, the bedroom on the other" width="422">
+  <br><sub>A tablet upright, and a foldable bent like a book: the room's side scrolls when it is taller than the half.</sub>
+</p>
+
+<p align="center">
+  <img src="https://imlink.salataputarica.hr.eu.org/h/JWElgxIExmnthXzArvvhIRF2UU1dSm3wDUogGEhs.png" alt="A phone on its side: the temperature on the left, the controls beside it" width="640">
+  <br><sub>A phone on its side: each column scrolls on its own when the screen is short.</sub>
+</p>
+
 From Android's "Large" font size up, the unit scrolls instead, as on a phone.
 
 ## Accessibility
@@ -74,6 +100,11 @@ The app works with TalkBack, Switch Access, Voice Access, large text and
 
 The pairing code still expires after 60 seconds, which the server decides.
 These are checked by tests in the repository's `test/` folder.
+
+<p align="center">
+  <img src="https://imlink.salataputarica.hr.eu.org/h/bsLvCqJdYyQcHV7ihjK9vExpt8793yxreGJgffQD.png" alt="The control screen at 1.3 times the text size: the page scrolls rather than cutting off the controls" width="240">
+  <br><sub>At 1.3× text the page scrolls; nothing is cut off.</sub>
+</p>
 
 ## How it stays in sync
 
@@ -122,6 +153,12 @@ Breeze's own switch, on the
 The hourglass beside the power switch: tap it, pick how long the unit should stay
 on, and **the server** switches it off. It keeps its promise with the phone
 asleep, flat, or in another country — the app only places the order.
+
+<p align="center">
+  <img src="https://imlink.salataputarica.hr.eu.org/h/yCUmaKqTJvi8Scsl9DPegu3BY8tpcdotPu4Dzldg.png" alt="The timer sheet: turn the unit off later, or on at a set day and time" width="240">
+  <img src="https://imlink.salataputarica.hr.eu.org/h/8rRuAZOUbIoGxxZFC6PmIalKld8Nsncw2wSSyjzn.png" alt="The control screen in AMOLED Black: the back room drying at 24°, fan on auto, horizontal flap, a sleep timer with 1 h 30 min left" width="240">
+  <br><sub>The sheet, and a sleep timer running: the hourglass fills and counts down.</sub>
+</p>
 
 Presets are 15, 30, 45, 60, 90 and 120 minutes, plus a custom box (1 minute to
 24 hours). While one is pending the hourglass fills in and shows the time left
